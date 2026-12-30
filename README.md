@@ -1,28 +1,60 @@
-# LLM Inference Calculator
+# Chris K.Z.
 
-I build a web tool for estimating how large language models map onto real consumer and workstation hardware, no installation or local setup required.
+**AI Infrastructure & Full-Stack Engineering**
 
-**Try it directly on the site:** [Open the LLM Inference Calculator](https://chrskz.github.io/chriskz.github.io/#/llm-calculator)
+Building software, local AI infrastructure, and practical inference systems.
+Focused on how language models map onto real consumer hardware.
+
+[Website](https://crispyweb.github.io/crispyweb/) · [GitHub](https://github.com/crispyweb) · [LinkedIn](https://linkedin.com/in/christopher-kusprajudi)
+
+---
+
+## About
+
+I've been tinkering with PCs and websites since high school. After a degree in
+business management I still ended up in tech, starting PC build services in 2019.
+
+By 2024 I shifted into software, freelancing as a full-stack web developer. Now I
+focus on AI infrastructure and LLM work — integrating models across devices,
+optimizing local inference, and building apps around them.
+
+---
+
+## Projects
+
+**LM-WebUI** — Local multimodal AI workspace with inference management, RAG, and privacy-first design.
+[github.com/lm-webui/lm-webui](https://github.com/lm-webui/lm-webui)
+
+**ZetoAI** — Agentic chat and LLM gateway. Multi-agent, cross-platform access, API routing.
+[zetoai.co](https://zetoai.co)
+
+**cookieweb.id** — AI website builder for launching websites and landing pages quickly.
+[cookieweb.id](https://cookieweb.id)
+
+**Pixl Komputer** — Custom PC builds for workstations, creators, and local AI.
+[pixlkomputer.com](https://pixlkomputer.com)
+
+---
+
+## Writing
+
+Technical notes on inference systems, hardware, and things I'm learning.
+
+[Read the notes →](https://crispyweb.github.io/crispyweb/#/blog)
+
+---
+
+## LLM Inference Calculator
+
+A web tool for estimating how large language models map onto real consumer and
+workstation hardware. No installation or local setup required.
+
+[Open the calculator →](https://crispyweb.github.io/crispyweb/#/llm-calculator)
 
 ![LLM Inference Calculator preview](public/llm-calculator.png)
 
-## About Me
-
-Hi, I'm **Chris** — I've been tinkering with PCs and websites since high school, started doing PC build services in 2019, and shifted into full-stack software engineering in 2024. These days I focus on AI infrastructure, local LLM inference, and building practical apps around LLMs.
-
-I built this tool to make it easier for me to calculate and test LLMs across different devices — saving time and cutting out the guesswork around what fits where. Hopefully it helps you plan your own local AI setups more easily too.
-
-## What You Can Do
-
 - **Hardware → Models** — Pick your GPU VRAM and system RAM to see which models and quantizations fit locally.
-- **Model → Hardware** — Choose a model and quantization to estimate weight memory, KV cache growth, GPU VRAM vs. system RAM allocation, and runtime compatibility.
+- **Model → Hardware** — Choose a model and quantization to estimate weight memory, KV cache growth, VRAM vs. system RAM split, and runtime compatibility.
 
-## How to Use
-
-You don't need to fork or run this project locally to use it. Just head straight to the site:
-
-- **Calculator:** [chrskz.github.io/main/llm-calculator](https://chrskz.github.io/chriskz.github.io/#/main/llm-calculator)
-- **Portfolio & Projects:** [chrskz.github.io/main](https://chrskz.github.io/chriskz.github.io/#/main)
-- **Blog & Notes:** [chrskz.github.io/main/blog](https://chrskz.github.io/chriskz.github.io/#/main/blog)
-
-If you spot an inaccurate estimate or have a suggestion, feel free to open an issue on this repository.
+I built this to plan LLMs across devices without the guesswork. If you spot an
+inaccurate estimate or have a suggestion, feel free to open an issue.

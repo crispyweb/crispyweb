@@ -14,10 +14,10 @@ const projectLinks = {
 } as const
 
 export const siteConfig = {
-  wordmark: '/chris-notes',
+  wordmark: '/crispyweb',
   name: 'Chris K.Z.',
   role: 'AI Infrastructure & Full-Stack Engineering',
-  githubUrl: 'https://github.com/chrskz',
+  githubUrl: 'https://github.com/crispyweb',
   linkedinUrl: 'https://linkedin.com/in/christopher-kusprajudi',
   projectLinks,
   projects: [
